@@ -17,3 +17,5 @@ TBD features/improvements
 7)Optimize bullet-ship collision
 
 8)Draw score on screen
+
+9)Remove support library dependency
