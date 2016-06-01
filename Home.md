@@ -16,6 +16,8 @@ TBD features/improvements
 
 7)Optimize bullet-ship collision
 
-8)Draw score on screen
+<s>8)Draw score on screen</s>
 
 <s>9)Remove support library dependency<s>
+
+10)Gunship movement,along with bullet starting point change.
