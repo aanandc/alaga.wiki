@@ -21,3 +21,8 @@ TBD features/improvements
 <s>9)Remove support library dependency<s>
 
 10)Gunship movement,along with bullet starting point change.
+
+11) one bullet can kill only one ship
+
+12) one bullet can be active at a time
+
