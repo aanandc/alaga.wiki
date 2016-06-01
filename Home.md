@@ -18,4 +18,4 @@ TBD features/improvements
 
 8)Draw score on screen
 
-9)Remove support library dependency
+<s>9)Remove support library dependency<s>
