@@ -2,7 +2,7 @@ Welcome to the alaga wiki!
 
 TBD features/improvements
 
-<del>1)Display in fullscreen</del>
+<strike>1)Display in fullscreen</strike>
 
 2)High score support
 
