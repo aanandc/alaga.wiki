@@ -18,11 +18,11 @@ TBD features/improvements
 
 <s>8)Draw score on screen</s>
 
-<s>9)Remove support library dependency<s>
+<s>9)Remove support library dependency</s>
 
 10)Gunship movement,along with bullet starting point change.
 
-11) one bullet can kill only one ship
+<s>11) one bullet can kill only one ship</s>
 
-12) one bullet can be active at a time
+<s>12) one bullet can be active at a time</s>
 
