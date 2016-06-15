@@ -12,7 +12,7 @@ TBD features/improvements
 
 5)Add starting activity
 
-6)Add ship to gunship collision
+<s>6)Add ship to gunship collision</s>
 
 7)Optimize bullet-ship collision
 
@@ -25,4 +25,6 @@ TBD features/improvements
 <s>11) one bullet can kill only one ship</s>
 
 <s>12) one bullet can be active at a time</s>
+
+13) Change starting the thread so that after user taps on screen the game starts
 
